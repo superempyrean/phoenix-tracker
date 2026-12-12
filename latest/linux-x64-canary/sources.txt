@@ -2304,6 +2304,7 @@ libdiscord/desktop/discord-desktop-chat-timeline-view/src/executed_command_popou
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/flagged.rs
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/gate.rs
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/hover_bar.rs
+libdiscord/desktop/discord-desktop-chat-timeline-view/src/invite_button.rs
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/jump_bar.rs
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/media.rs
 libdiscord/desktop/discord-desktop-chat-timeline-view/src/message_menu.rs
@@ -3345,6 +3346,7 @@ libdiscord/desktop/discord-desktop-guild-settings-view/src/automod.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/automod/action_modal.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/automod/editor.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/badge_grid.rs
+libdiscord/desktop/discord-desktop-guild-settings-view/src/bans.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/boost_perks.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/community.rs
 libdiscord/desktop/discord-desktop-guild-settings-view/src/confirm.rs
@@ -4545,6 +4547,7 @@ libdiscord/desktop/discord-desktop-video/src/vp9_loop.rs
 libdiscord/desktop/discord-desktop-video/src/webm.rs
 libdiscord/desktop/discord-desktop-video/src/zero_copy.rs
 libdiscord/desktop/discord-desktop-voice-view/src/activity_card.rs
+libdiscord/desktop/discord-desktop-voice-view/src/call_echoes.rs
 libdiscord/desktop/discord-desktop-voice-view/src/call_feedback.rs
 libdiscord/desktop/discord-desktop-voice-view/src/call_grid.rs
 libdiscord/desktop/discord-desktop-voice-view/src/call_header_activity.rs
