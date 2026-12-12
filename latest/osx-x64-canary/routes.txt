@@ -4,6 +4,7 @@
 /activities/{}
 /activities/{}/test-mode
 /activities/{}/{}
+/activity
 /age-verification/incode/interview
 /age-verification/incode/session
 /age-verification/manual-review
@@ -237,6 +238,7 @@
 /family-center/{}/settings-and-consents
 /family-center/{}/settings-proto
 /feature/badges
+/feature/boost
 /feature/family-center/my-family/{}/{}
 /feedback-reports
 /friend-suggestions/{}
@@ -435,6 +437,7 @@
 /member-verification-for-hub/{}
 /member-verification-for-hub/{}/{}
 /member-verification/{}
+/message-requests
 /message/attachments
 /messages-log/guild-channels/get
 /messages-log/private-channels/get
@@ -468,6 +471,7 @@
 /privacy
 /private/clip-feedback
 /quest-home
+/quest-home?filter=reward_virtual_currency
 /quest-home?open_hexagon_perks_modal=true
 /quest-preview
 /quests/creatives/{}/claim-reward
@@ -529,6 +533,7 @@
 /sticker-packs/{}
 /stickers/{}
 /stickers/{}/guild
+/store
 /store/email/resend-payment-verification
 /store/eulas/{}
 /store/published-listings/skus
