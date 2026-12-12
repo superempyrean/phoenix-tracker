@@ -5,7 +5,6 @@ account.riotgames.com
 aes.sgp.pvp.net
 age-verification-k-id.privately.swiss
 api.lab.amplitude.com
-api.spotify.com
 api.stripe.com
 api.twitch.tv
 apps.apple.com
@@ -52,12 +51,10 @@ etsy.com
 example.com
 facebook.com
 family.k-id.com
-giphy.com
 github.com
 hcaptcha.com
 hooks.stripe.com
 i.dis.gd
-i.giphy.com
 i.imgur.com
 i.scdn.co
 i.ytimg.com
@@ -71,13 +68,11 @@ js.braintreegateway.com
 js.hcaptcha.com
 js.stripe.com
 kit.cash.app
-learn.microsoft.com
 letterboxd.com
 login.cloudflareaccess.org
 maps.googleapis.com
 marvelrivals.com
 media.discordapp.net
-media.giphy.com
 music.amazon.com
 music.amazon.es
 music.amazon.fr
@@ -128,6 +123,7 @@ w.soundcloud.com
 wutheringwaves-dc.kurogames-global.com
 www.authy.com
 www.bestbuy.com
+www.crisistextline.org
 www.crunchyroll.com
 www.discord.com
 www.discordapp.com
